@@ -1,0 +1,9 @@
+{
+  "uuid": "stop-focus-steal@local",
+  "name": "Stop Focus Steal",
+  "description": "Stops applications that are already running from taking keyboard focus away from you. Newly launched applications still get focus, and so does anything you do yourself: clicking a window, alt-tab, the overview and the dash. Window stacking can optionally be protected the same way.",
+  "shell-version": ["50"],
+  "session-modes": ["user"],
+  "settings-schema": "org.gnome.shell.extensions.stop-focus-steal",
+  "gettext-domain": "stop-focus-steal"
+}

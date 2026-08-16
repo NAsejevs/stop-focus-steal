@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.stop-focus-steal"
+          path="/org/gnome/shell/extensions/stop-focus-steal/">
+    <key name="restore-stacking" type="b">
+      <default>false</default>
+      <summary>Keep windows from raising themselves</summary>
+      <description>
+        Put a window that jumps in front without your input back where it was.
+        Keyboard focus is protected whether or not this is enabled.
+      </description>
+    </key>
+  </schema>
+</schemalist>
